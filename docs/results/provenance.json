@@ -1,0 +1,25 @@
+{
+  "repository": "tiramisuuuuuuu/CMPE-252-Final-Project",
+  "source_commit": "fb7c5e529be52a4de20beac86dc78c0de0946daf",
+  "source_commit_message": "Updated with TensorFlow Neural Networks - training curves by Epoch",
+  "source_commit_date": "2026-12-01T23:29:26Z",
+  "review_date": "2026-12-11",
+  "notebook_counts": {
+    "Emotion_Classification_Project.ipynb": {
+      "cells": 197,
+      "charts": 15,
+      "saved_errors": []
+    },
+    "LLM_Baseline.ipynb": {
+      "cells": 11,
+      "charts": 13,
+      "saved_errors": []
+    }
+  },
+  "notebook_chart_outputs": 28,
+  "repository_chart_files": 64,
+  "total_chart_occurrences_preserved": 92,
+  "unique_image_sha256_count": 79,
+  "method": "Read saved notebook outputs; extracted original PNG bytes unchanged. No model retraining or new API generations.",
+  "chart_manifest": "chart_manifest.json"
+}

@@ -1,0 +1,15 @@
+{
+  "source_commit": "fb7c5e529be52a4de20beac86dc78c0de0946daf",
+  "charts_preserved": 92,
+  "notebook_chart_outputs": 28,
+  "existing_repository_chart_files": 64,
+  "unique_image_hashes": 79,
+  "all_chart_bytes_verified": true,
+  "html_embedded_images": 92,
+  "markdown_image_links_checked": true,
+  "repository_relative_links_checked": true,
+  "source_notebook_copies_match_git_blobs": true,
+  "models_retrained": false,
+  "new_api_generations": false,
+  "source_notebooks_modified": false
+}
